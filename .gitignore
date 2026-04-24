@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+._*
+dist/
+build/
+
+# Secrets — never commit
+credentials.json
+token.json
+
+# Run artifacts (auto-generated daily reports)
+birthday_report_*.txt
